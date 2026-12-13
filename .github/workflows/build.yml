@@ -27,6 +27,7 @@ jobs:
       - name: Generate Release Keystore
         run: |
           keytool -genkeypair -v \
+            -storetype JKS \
             -keystore app/release.keystore \
             -alias winxbet24 \
             -keyalg RSA -keysize 2048 -validity 10000 \
